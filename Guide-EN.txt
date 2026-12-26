@@ -8,7 +8,7 @@ The official installer is at https://github.com/vladitesting-design/Launch25/rel
 
 For Russian, see Guide-RU.txt.
 
- Launch25 1.2.1
+ Launch25 1.2.2
 
 - On first use, Launch25 opens in Play mode. Choose Edit at the bottom left for detailed changes. It remembers your choice.
 - Record counts four beats before starting from rest. Turn Count-in on or off under MIDI input. Click controls the metronome separately. If the sound crackles or cuts out, try MIDI input → Safe audio. This uses a larger buffer and can add a little delay.
@@ -114,6 +114,7 @@ For part of a bar, choose the grid in the piano roll (down to 1/32). Drag across
 
 For two bars of drums under six bars of piano, click the repeat arrows on the drum block. The dimmer blocks show the next passes. Click the green arrows again to stop them. Leave the transport on All bars to hear the whole arrangement. Turning off the main Loop button plays the song once, with the drums still repeating.
 
+ Trimming a few notes or a short rest at either end keeps clip repeats on the beat. If you saved a drifting loop in 1.2.1, turn the clip repeat off and back on with its arrows. This resets the repeat length to whole bars. Drag the repeat end again if needed.
  Drag the right edge of a block into empty space to repeat it for a specific length. Drag the end of the repeats to adjust it. The last pass can be shorter.
  To repeat a smaller phrase, select its track and drag on the piano roll ruler. Open the menu next to Repeat and choose Repeat only on followed by the instrument name. The whole song can play again.
  Each track can have one repeating section. It fills empty space up to the next occupied bar or the project end. Repeats set to the end follow new bars. Click a dimmed copy to return to the original. Edits there change all passes. Repeats are saved with the project and included in WAV export.
