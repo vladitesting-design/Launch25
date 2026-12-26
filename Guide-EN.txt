@@ -1,0 +1,140 @@
+﻿ Launch25
+
+Run Launch25-Setup.exe on 64-bit Windows 10 or 11 with .NET Framework 4.8. Choose English or Russian and install. Open Launch25 from the desktop or Start menu. All 56 built-in sounds work without accounts or plug-ins. Launch25 uses local recordings, synthesised sounds and the Windows instrument bank.
+
+Open ? in the top right or press F1, then choose Check for Updates. If a newer version is available, click Download, then Install and close Launch25. Save any unsaved project when prompted. Setup updates the installed copy and keeps your projects and preferences. Back cancels the download. Launch25 checks for updates only when asked.
+
+The official installer is at https://github.com/vladitesting-design/Launch25/releases/latest/download/Launch25-Setup.exe . The installer is unsigned, so Windows may ask for confirmation. If you use the portable ZIP instead, extract the entire archive. Keep Sounds and Launch25Host.exe beside Launch25.exe. Updating from a portable copy creates a separate installed copy. Use the desktop shortcut afterward.
+
+For Russian, see Guide-RU.txt.
+
+ First session
+
+1. Connect a Launchkey 25 MK3 over USB. A green light beside the input name means Launch25 opened the port. If you see two ports, choose LKMK3 MIDI, the first one. Close other music apps if Windows reports it busy.
+2. Press Play to listen to the editable eight-bar example. Stop rewinds. New Project starts with one empty Grand Piano track and a repeating two-bar timeline. Click + 2 bars to extend all tracks together. − removes the last two bars and their notes from every track, always keeping bars 1–2. Sustained notes stop at the new end. Ctrl+Z restores the removed music.
+3. Double-click a track or click its instrument icon. Pick a family, then click a sound to apply it and close the menu. Press Back or Esc to go back without choosing a sound. Add track opens the same picker for one new part. The selected row receives the keyboard and pads. On the MK3, hold Shift and tap the Drum pad to use its drum layout, then choose a drum track in Launch25.
+4. Press Record and play. Press Stop to finish. Enable the metronome before recording for a four-beat count-in from rest. Repeat cycles through the selected bars, including empty ones. Each recording pass adds notes. Turn Repeat off to record a longer take and the timeline will grow as you play.
+5. Capture adds up to 30 seconds of unrecorded playing. At rest it places the first note at the playhead and uses the project tempo. While playing along, notes keep their timeline positions. Capture does not guess a new tempo. The buffer lives in memory and clears on capture, undo, project change or exit.
+6. Save Project stores editable notes, instruments, tempo, volume, mute and solo in a .launch25 file. Load Project opens it. Use Ctrl+Shift+S to save another copy. The up-arrow beside Load exports the audible mix to a 48 kHz, 16-bit WAV at the current master level. It excludes the metronome.
+
+The globe button in the upper right switches between English and Russian. Your language choice is stored in %LOCALAPPDATA%\Launch25\language.txt. User-entered project names are kept in their original language.
+
+ Scale & Arp
+
+Select a melodic track. Click Scale & Arp at the bottom right. You can play the Launchkey and the computer keys while this menu is open. The settings are saved separately for each track.
+
+1. Choose A and Blues. Each key plays the nearest note in A blues. When two notes are equally close, the lower one wins. All notes restores normal pitches. Major, minor, both pentatonic scales and Dorian are also available.
+2. Select Up, Down or Up & down and hold a chord. Try 1/8 first. Choose 1/16 for faster steps, 1/4 for slower steps or 1/8 triplet for three notes per beat. The tempo follows the project. The sustain pedal keeps the pattern going.
+3. Back keeps your choices. Off stops the arpeggiator. Reset keyboard clears both effects for this track. Release and press the keys again after changing an option.
+
+Record and Capture store each resulting note in the piano roll. Changing these settings later leaves existing notes intact. The original pitch of a roll note is always used for editing and playback. Drum tracks and MIDI channel 10 pads bypass both effects. These settings work inside Launch25. Leave the keyboard's own Arp and Scale modes off when using these controls.
+
+ Optional plug-ins
+
+Double-click a track and choose Plug-ins. Select an available instrument and wait for the ready message. Gray entries require a local 64-bit VST3. An asterisk on a track indicates a replacement sound. If a plug-in cannot be loaded, the original instrument choice stays in the project. Check the export message for substitutions.
+
+Launch25 looks in Plugins beside the app and the standard Windows VST3 folders. Use trusted vendor installers. The portable Surge XT 1.3.4 package is available at https://github.com/surge-synthesizer/releases-xt/releases/tag/1.3.4 . Keep Surge XT.vst3, SurgeXTData and SurgeXTUserData together in Plugins/Surge Synth Team. Third-party instruments are separate downloads.
+
+The host uses the default sound, with no plug-in editor. You can supply a matching VST3 preset in Plugins using the filename Organ.vstpreset for CollaB3, Guitar.vstpreset for Ample Guitar M Lite, Surge.vstpreset for Surge XT or Vital.vstpreset for Vital. The orchestra slot requires Kontakt and Orchestra.vstpreset saved with an activated orchestra loaded. A Kontakt .nki or a renamed file will not work. Presets apply to every instance of that instrument. Keep the same installed instruments and preset files when moving a project. Only Surge XT was tested with the host.
+
+ Sounds to try
+
+Choose Grand Piano and try the same key softly, normally and firmly. The stereo Yamaha C5 uses 16 recorded strengths and separate key releases. Try Electric Piano for the Rhodes, Finger Bass for up to three alternating takes and Upright Bass for four. For the full list of sources, open ? → Sound credits.
+
+Older projects keep their original sounds. To upgrade one track, double-click its row and choose the same instrument again. Ctrl+Z restores the previous sound. In a new project the updated sounds are automatic.
+
+Start with your speakers turned down. This version raises the quieter instruments, especially the drums. Your saved volume sliders stay where you set them, so check the mix of older songs before exporting. The slider on each track changes that part. The speaker slider at the top changes the whole mix.
+
+Each of the seven families has eight sounds. Double-click a track and choose a family. Click the speaker beside any sound to listen without changing the track or closing the menu. Drum previews play the kick, snare and closed hi-hat. Click the name to choose a sound and close the menu. Older projects keep their previous instruments until you choose replacements.
+
+- Rock — Guitar → Distortion, Bass → Rock Bass, Drums → Rock Kit. Add Keys → Rock Organ for chords.
+- Blues — Guitar → Blues Lead, Keys → Blues Harmonica, Drums → Blues Kit. Hold a lead note to hear the vibrato come in.
+- Country — Strings → Country Fiddle or Banjo, Keys → Honky-Tonk Piano, Drums → Country Kit.
+- Techno — Drums → Techno Kit, Synth → Acid Bass. Hold a note on Pulse Gate for a rhythmic pulse.
+
+Try holding the same chord on Church Organ, Abyss Organ and Rock Organ. Listen for the bright pipes, the deep swell and the spinning speaker effect. For changing textures, try Ocean Waves or Glass Rain under the Strings family's Concert Harp, Sitar or Orchestra Hit.
+
+ Playing bass
+
+Try Finger Bass for a round sound, Picked Bass for an audible pick attack and Muted Bass for short stops. Upright Bass uses plucked double bass recordings. Rock Bass uses four recorded strengths from Growlybass with a little drive. Fretless Bass slides into the note. Sub Bass sustains a low synthesized tone.
+
+ Playing drums
+
+Choose Drums → Rock Kit. Tap the snare pad gently a few times, then hit it harder. The acoustic kits use different recordings for soft, medium and strong strikes. Repeated hits alternate between takes. Try an open hi-hat followed by the closed or pedal hi-hat to cut it short.
+
+Try Blues Kit for a softer backbeat or Country Kit for a short brush snare. In Country Kit the second snare gives you a stick hit. Brush Kit also uses brushes on the toms and cymbals. 808 Kit has a long bass drum, Electronic Kit has pitched toms and a gated snare, and Techno Kit has a driven kick and tight hats.
+
+All eight kits keep the same pad positions. Studio and Blues use different snare positions, each with 36 strikes grouped into 12 strengths. Rock and Brush retain six strengths and three takes per strength. WAV export lets the final cymbal ring out and checks the level between samples. If the estimated peak would overload, the whole export is turned down slightly.
+
+ Playing guitar
+
+Try Guitar → Blues Lead. Play a key softly, then strike it harder for a brighter attack and more drive. Hold the note for vibrato. Move the Launchkey pitch wheel to bend the note up or down by up to two semitones, then let the wheel return to the middle.
+
+Clean Electric has a light chorus. Blues Lead uses a hollow-body guitar and a short echo. Distortion uses an Epiphone electric. Muted Electric uses short staccato notes. Steel Guitar has three recorded playing strengths. The electric guitars alternate between two takes of each note.
+
+Try Wah Guitar for a filter that opens on the attack and 12-String Guitar for the sound of paired strings. Save and reopen projects in this version to keep the new instruments, block placement and pitch bends.
+
+ Repeating part of a song
+
+Open All bars (or All on small screens) next to Repeat. Click 3, then 4. The green highlight shows which bars will repeat. Press Play or Record to start at bar 3. After bar 4 the music returns to bar 3. Stop also returns to bar 3.
+
+You can also drag across the bar numbers above the tracks. To repeat a single bar, double-click its number. Choose All bars in the menu to repeat the entire project again. The Loop button on the Launchkey switches repeat off and on without clearing your choice. Finish recording before changing the range.
+
+For part of a bar, choose the grid in the piano roll (down to 1/32). Drag across the ruler just above the notes, or across the small tick marks under the bar numbers at the top. Pull either green corner to lengthen or shorten the selection. The menu next to Repeat also has arrows to move the start or end by one grid step. Positions show bar, beat and sixteenth. A trailing + means another 1/32. The end is where playback jumps back. To sustain a single note, drag its right edge in the piano roll. Drum hits decay naturally.
+
+ Repeating one part while the song continues
+
+For two bars of drums under six bars of piano, click the repeat arrows on the drum block. The dimmer blocks show the next passes. Click the green arrows again to stop them. Leave the transport on All bars to hear the whole arrangement. Turning off the main Loop button plays the song once, with the drums still repeating.
+
+ Drag the right edge of a block into empty space to repeat it for a specific length. Drag the end of the repeats to adjust it. The last pass can be shorter.
+ To repeat a smaller phrase, select its track and drag on the piano roll ruler. Open the menu next to Repeat and choose Repeat only on followed by the instrument name. The whole song can play again.
+ Each track can have one repeating section. It fills empty space up to the next occupied bar or the project end. Repeats set to the end follow new bars. Click a dimmed copy to return to the original. Edits there change all passes. Repeats are saved with the project and included in WAV export.
+
+Saving the project keeps the selected range. WAV export includes the full song.
+
+ Playing from the board
+
+The default MK3 standalone mode sends the performance and button messages through one USB input. Leave the second DAW port free. These controls are implemented for the standalone layout on MIDI channel 16.
+
+| Launchkey control | In Launch25 | PC shortcut |
+| --- | --- | --- |
+| Play | Start playback | Space to play or pause |
+| Stop | Stop and rewind | Home |
+| Record | Start or finish a take on the selected track | R |
+| Loop | Toggle repeat for the selected bars or the whole song | B |
+| Capture MIDI | Keep recent playing | C |
+| Quantise | Move note starts on this track to the nearest grid line | Ctrl+Q |
+| Click | Toggle metronome and recording count-in | Metronome icon |
+| Undo | Reverse the latest edit | Ctrl+Z, Ctrl+Y to redo |
+| Track left or right | Select an instrument | Click a row |
+
+Launch25 gives light touches on MIDI keys and pads more volume. A medium strike reaches the strength of a new piano roll note. Record and Capture save the adjusted strength. Click a note to hear its saved strength. Existing projects keep their original levels.
+
+ Check the octave and touch response
+
+Choose Grand Piano, press 0 on the computer, then play a key on the Launchkey. Press X and play the same key again. It should sound one octave higher. Z moves down an octave. The bottom right shows the app's offset. 0 resets it. The shift applies to new MIDI and computer key presses, including new recordings. Notes you already recorded and notes you click in the piano roll keep their pitch.
+
+The board's own Octave buttons work independently. Press both at once to reset its octave. MIDI drum tracks and the default channel 10 drum pads keep their original note numbers. On drum tracks Z/X change which drum sounds the computer keys play.
+
+Open the MIDI device menu at the top. Play the same key softly and firmly, then do the same on one drum pad. The last five strikes appear with the newest on the right. MIDI in shows the velocity sent by the board. Launch25 shows the strength used for sound and recording. A different note or channel starts a fresh comparison.
+
+To check the board, press Settings on the MK3. Use the Scene arrows to select Velocity Curve (Keys) or Velocity Curve (Pads) and the Track arrows to change the value. Try Off for fixed velocity, exit Settings and repeat the test. Then restore Normal. The first row should vary again with your touch. The app reads the result and leaves the hardware settings alone.
+
+A sustain pedal extends held notes. Record and Capture keep pitch-wheel movements on the notes played on that MIDI channel. The bends follow the notes through edits, playback and WAV export. Drums ignore the wheel. Projects store MIDI performances. Microphone recording, dedicated DAW mode, pads for launching scenes, custom knob assignments and hardware display updates are outside this version.
+
+ Editing
+
+- Drag a colored block left or right to move it to empty bars on the same track. Green shows the destination. Red means the bars are occupied. Release to move the notes, press Esc to cancel or Ctrl+Z to undo. Use Shift + wheel while dragging to move between groups of eight bars. You can move blocks during playback. Finish recording before moving them.
+- Select a note, a colored block or a track name and press Delete. A white outline shows what will be removed. Ctrl+Z undoes the deletion.
+
+- Select a colored area to see those two bars in the piano roll. Click either time ruler to place the playhead. The arrows beside the bar numbers move to earlier or later bars.
+- Open the list next to Piano roll. Check any combination of tracks, choose Only beside one track, or click All tracks. Press Back to close the list. Follow active track switches the view when you select a track above. Visibility changes leave playback and the recording target alone.
+- With multiple tracks visible, the roll hides unused pitches in the displayed bars. Drag a note up or down to move it to another visible pitch. Click All notes above the keys to draw other pitches, then Hide empty to collapse the gaps again. A single track or empty page shows the regular keyboard.
+- Each note uses its track's color. Clicking a note selects its track. New notes go to the active track if visible, otherwise to the first visible track. To change an instrument, double-click its row above.
+- Fix timing (Ctrl+Q or Quantise on the Launchkey) moves the start of every note on the active track to the nearest grid line. 1/16 means the nearest sixteenth note. Other tracks keep their timing, even when visible. Ctrl+Z undoes the change.
+- Click in the piano roll to add a note. Drag the note to move it. Drag its right edge to stretch it. Right-click or use Delete to remove it. The arrows on the computer keyboard move a selected note one grid step or semitone.
+- Scroll the piano roll to see other pitches. Shift + wheel moves through time. Ctrl + wheel over a note changes its velocity. Ctrl+D copies the two displayed bars on the selected track into the following two bars.
+- M mutes a track. S solos it. Drag a track's slider to balance the mix. Right-click the track to duplicate or remove it. Scroll over the track area for additional tracks. Drag the horizontal divider to give either view more space.
+- Without the controller, play the computer keys A W S E D F T G Y H U J K. F1 opens help.
+
+
