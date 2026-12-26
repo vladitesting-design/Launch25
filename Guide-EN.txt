@@ -19,6 +19,16 @@ For Russian, see Guide-RU.txt.
 
 The globe button in the upper right switches between English and Russian. Your language choice is stored in %LOCALAPPDATA%\Launch25\language.txt. User-entered project names are kept in their original language.
 
+ Play along with a song
+
+1. Click Import or press Ctrl+I and choose a local MP3 or WAV. You can also drop one file onto Launch25. An untouched startup example gives way to a blank piano part. Importing into your own project keeps your instruments and notes. A new import can replace the existing backing track with your confirmation.
+2. If a steady tempo is detected, choose whether to use it or keep the project BPM. The estimate can be off by half or double. Changing tempo affects the grid and MIDI parts. The audio keeps its natural speed and pitch.
+3. Select the instrument you want to play and press Record. Use the blue track's volume, M and S controls to balance, mute or solo the backing. Click a point on its waveform to start there. For a long song, the thin strip underneath jumps to another part of the song. Turn Repeat off to seek outside an active loop.
+4. Drag along the ruler to repeat a section. Move the waveform by dragging its middle, or trim either edge using the current grid. Use Shift + mouse wheel to change pages during a drag. Click the file name for options including Trim to loop and Restore full recording. Ctrl+Z undoes an edit.
+5. Save the project to keep the backing file and editable notes together. The project includes a full copy of the imported file, including any trimmed sections. Export WAV gives you Current mix or My parts only. The second choice leaves out the backing and preserves timing.
+
+One backing file per project, up to 30 minutes and 400 MB. Audio import uses Windows Media Foundation. Projects containing audio need Launch25 1.1.0 or later. Only share projects or exports if you have permission to include the recording.
+
  Scale & Arp
 
 Select a melodic track. Click Scale & Arp at the bottom right. You can play the Launchkey and the computer keys while this menu is open. The settings are saved separately for each track.
