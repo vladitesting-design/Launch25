@@ -1,4 +1,4 @@
-﻿ Launch25
+ Launch25
 
 Run Launch25-Setup.exe on 64-bit Windows 10 or 11 with .NET Framework 4.8. Choose English or Russian and install. Open Launch25 from the desktop or Start menu. All 56 built-in sounds work without accounts or plug-ins. Launch25 uses local recordings, synthesised sounds and the Windows instrument bank.
 
@@ -8,12 +8,30 @@ The official installer is at https://github.com/vladitesting-design/Launch25/rel
 
 For Russian, see Guide-RU.txt.
 
+ Launch25 1.2.1
+
+- On first use, Launch25 opens in Play mode. Choose Edit at the bottom left for detailed changes. It remembers your choice.
+- Record counts four beats before starting from rest. Turn Count-in on or off under MIDI input. Click controls the metronome separately. If the sound crackles or cuts out, try MIDI input → Safe audio. This uses a larger buffer and can add a little delay.
+- New piano and string tracks start with 18% room reverb. Saved tracks keep their own settings.
+- Capture separates playback attempts. If you stop after a take and touch one or two keys by accident, Capture still uses the take. To record a short new phrase immediately, press Record.
+
+
+- Play mode at the bottom left opens large sound buttons for the selected track. Edit brings the piano roll, plug-ins, scales and arpeggiator back. Launch25 remembers the view.
+- Load Project lists up to six recent projects. Use Browse this PC for others. Launch25 opens the last project you saved or loaded when it is still available.
+- Every 30 seconds, changed projects get a local recovery copy. Launch25 keeps three snapshots with shared backing audio. After an interruption, choose Restore and save the recovered copy under a new name. Later leaves the copies on this computer. Discard clears them. Save important work yourself too.
+- New projects start with Repeat off. Press B when you want to loop. During the count-in, hold a note through beat one or tap it up to 125 ms early. Launch25 puts it at the start of the take. During a loop, Capture prefers the last completed pass containing notes within its 30-second history. If no pass finished it uses the current one.
+- In the MIDI input menu, try Light (the original response), Normal or Full dynamics. Launch25 estimates playback delay. If recorded notes consistently land late against a backing track, raise the correction in 5 ms steps. If early, lower it. Reset returns to automatic correction.
+- Right-click a track and choose Track effects for brightness and room reverb. At zero, these leave the original sound unchanged. The settings follow that track through Save and WAV export. The modulation wheel adds vibrato to built-in melodic sounds. Use 1.2 or later when editing these projects to preserve the new settings.
+- MIDI input → Knobs & MK3 display lets you assign volume, brightness, reverb and master volume. Select a control, then turn the knob. The default controllers are CC 21 through 24. Turn through the displayed value first to avoid sudden jumps. Knob adjustments set the mix for the whole track.
+- MK3 pad lights & display uses the second USB MIDI port for this session. Close other software using that port first. The display uses short English names because its character set has no Cyrillic. Exit normally to return to standalone mode.
+- Launch25 follows the Windows default output. Check speaker volume before unplugging headphones. Diagnostic codes are kept in %LOCALAPPDATA%\Launch25\Launch25.log. This file stays on your computer.
+
  First session
 
 1. Connect a Launchkey 25 MK3 over USB. A green light beside the input name means Launch25 opened the port. If you see two ports, choose LKMK3 MIDI, the first one. Close other music apps if Windows reports it busy.
-2. Press Play to listen to the editable eight-bar example. Stop rewinds. New Project starts with one empty Grand Piano track and a repeating two-bar timeline. Click + 2 bars to extend all tracks together. − removes the last two bars and their notes from every track, always keeping bars 1–2. Sustained notes stop at the new end. Ctrl+Z restores the removed music.
+2. On first launch, press Play to listen to the editable eight-bar example. Stop rewinds. New Project starts with one empty Grand Piano track and two visible bars with Repeat off. Click + 2 bars to extend all tracks together. − removes the last two bars and their notes from every track, always keeping bars 1–2. Sustained notes stop at the new end. Ctrl+Z restores the removed music.
 3. Double-click a track or click its instrument icon. Pick a family, then click a sound to apply it and close the menu. Press Back or Esc to go back without choosing a sound. Add track opens the same picker for one new part. The selected row receives the keyboard and pads. On the MK3, hold Shift and tap the Drum pad to use its drum layout, then choose a drum track in Launch25.
-4. Press Record and play. Press Stop to finish. Enable the metronome before recording for a four-beat count-in from rest. Repeat cycles through the selected bars, including empty ones. Each recording pass adds notes. Turn Repeat off to record a longer take and the timeline will grow as you play.
+4. Press Record and play. Press Stop to finish. When starting from rest, wait for the four count-in beats. Repeat cycles through the selected bars, including empty ones. Each recording pass adds notes. Turn Repeat off to record a longer take and the timeline will grow as you play.
 5. Capture adds up to 30 seconds of unrecorded playing. At rest it places the first note at the playhead and uses the project tempo. While playing along, notes keep their timeline positions. Capture does not guess a new tempo. The buffer lives in memory and clears on capture, undo, project change or exit.
 6. Save Project stores editable notes, instruments, tempo, volume, mute and solo in a .launch25 file. Load Project opens it. Use Ctrl+Shift+S to save another copy. The up-arrow beside Load exports the audible mix to a 48 kHz, 16-bit WAV at the current master level. It excludes the metronome.
 
@@ -104,7 +122,7 @@ Saving the project keeps the selected range. WAV export includes the full song.
 
  Playing from the board
 
-The default MK3 standalone mode sends the performance and button messages through one USB input. Leave the second DAW port free. These controls are implemented for the standalone layout on MIDI channel 16.
+The default MK3 standalone mode sends the performance and button messages through one USB input. The optional lights and display need the second DAW port. These controls are implemented for the standalone layout on MIDI channel 16.
 
 | Launchkey control | In Launch25 | PC shortcut |
 | --- | --- | --- |
@@ -114,11 +132,11 @@ The default MK3 standalone mode sends the performance and button messages throug
 | Loop | Toggle repeat for the selected bars or the whole song | B |
 | Capture MIDI | Keep recent playing | C |
 | Quantise | Move note starts on this track to the nearest grid line | Ctrl+Q |
-| Click | Toggle metronome and recording count-in | Metronome icon |
+| Click | Toggle the metronome | Metronome icon |
 | Undo | Reverse the latest edit | Ctrl+Z, Ctrl+Y to redo |
 | Track left or right | Select an instrument | Click a row |
 
-Launch25 gives light touches on MIDI keys and pads more volume. A medium strike reaches the strength of a new piano roll note. Record and Capture save the adjusted strength. Click a note to hear its saved strength. Existing projects keep their original levels.
+The default Light setting gives light touches on MIDI keys and pads more volume. A medium strike reaches the strength of a new piano roll note. Record and Capture save the adjusted strength. Click a note to hear its saved strength. Existing projects keep their original levels.
 
  Check the octave and touch response
 
@@ -130,9 +148,14 @@ Open the MIDI device menu at the top. Play the same key softly and firmly, then 
 
 To check the board, press Settings on the MK3. Use the Scene arrows to select Velocity Curve (Keys) or Velocity Curve (Pads) and the Track arrows to change the value. Try Off for fixed velocity, exit Settings and repeat the test. Then restore Normal. The first row should vary again with your touch. The app reads the result and leaves the hardware settings alone.
 
-A sustain pedal extends held notes. Record and Capture keep pitch-wheel movements on the notes played on that MIDI channel. The bends follow the notes through edits, playback and WAV export. Drums ignore the wheel. Projects store MIDI performances. Microphone recording, dedicated DAW mode, pads for launching scenes, custom knob assignments and hardware display updates are outside this version.
+A sustain pedal extends held notes. Record and Capture keep pitch-wheel movements on the notes played on that MIDI channel. The bends follow the notes through edits, playback and WAV export. Drums ignore the wheel. Projects store MIDI performances. Microphone recording and scene launching are outside this version.
 
  Editing
+
+- Started late? Right-click the track and choose Remove leading silence. The first note moves to beat one and all later notes on that track move with it. Other tracks stay in place.
+- Trim a clip by dragging either bottom corner inward. This removes notes from that edge and keeps the remaining music at its original time. The handle higher up on the right still controls repeats.
+- Cut the middle by dragging along the strip at the bottom of a colored block. You can also hold Shift and drag across a track or the piano roll. The gold area shows the time selected on the active track. The ruler above selects playback repeats.
+- Delete leaves a gap. Shift+Delete or Delete & close gap brings the rest of that track forward. Esc clears the selection. Ctrl+Z undoes the edit. For a repeating part, edit the original or switch off its repeat first. These edits apply to instrument tracks. To trim a backing track, use the waveform edges.
 
 - Drag a colored block left or right to move it to empty bars on the same track. Green shows the destination. Red means the bars are occupied. Release to move the notes, press Esc to cancel or Ctrl+Z to undo. Use Shift + wheel while dragging to move between groups of eight bars. You can move blocks during playback. Finish recording before moving them.
 - Select a note, a colored block or a track name and press Delete. A white outline shows what will be removed. Ctrl+Z undoes the deletion.
